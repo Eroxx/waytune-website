@@ -1,6 +1,6 @@
 // Fill these in once, here. Empty ones stay hidden.
 var SUPPORT_EMAIL = "support@waytuneapp.com";
-var DISCORD = "";            // the invite
+var DISCORD = "https://discord.gg/VX3VSFM2fM";
 
 document.querySelectorAll("[data-email]").forEach(function (el) { if (!SUPPORT_EMAIL) return; el.hidden = false; var a = el.querySelector("a"); a.href = "mailto:" + SUPPORT_EMAIL; a.textContent = SUPPORT_EMAIL; });
 document.querySelectorAll("[data-discord]").forEach(function (el) { if (!DISCORD) return; el.hidden = false; el.href = DISCORD; });

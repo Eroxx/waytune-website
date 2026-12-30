@@ -77,6 +77,12 @@ button.tile { cursor: zoom-in; }
 .store-badge { display: inline-block; line-height: 0; margin: 11px 0; }
 .store-badge img { height: 44px; width: auto; margin: 0; border-radius: 0; }
 
+/* Discord: its own mark, in its blurple */
+.discord { display: inline-flex; align-items: center; gap: 8px; }
+.discord svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+.top nav a.discord, footer a.discord { color: #a3aaff; }
+.discord.button { min-height: 52px; padding: 12px 22px; border-radius: 16px; background: #5865f2; color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 5px 0 #3c45a5; }
+
 footer { background: var(--well); display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 24px; padding: 30px 20px 40px; font-size: 16px; color: var(--soft); }
 footer > * { padding: 8px 0; } footer a { color: var(--soft); }
 
