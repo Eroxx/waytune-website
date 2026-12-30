@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waytune: a loop that branches, with odds you set</title>
+<meta name="description" content="Waytune is a MIDI effect plugin for iPad, iPhone and Mac. Write short phrases, join them with roads, and set how often the tune takes each one.">
+<link rel="canonical" href="https://waytuneapp.com/">
+<meta property="og:title" content="What if your loop could branch, and you set the odds?">
+<meta property="og:description" content="Waytune is a MIDI effect plugin for iPad, iPhone and Mac. Write short phrases, join them with roads, and set how often the tune takes each one.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://waytuneapp.com/">
+<meta property="og:image" content="https://waytuneapp.com/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15122b">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=M+PLUS+Rounded+1c:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><img src="img/icon.svg" alt="" width="40" height="40"><span>Waytune</span></a>
+  <nav><a href="#twice">Hear it</a><a href="#how">How it works</a><a href="#playheads">Playheads</a><a href="#aum">In AUM</a><a class="keep" href="support.html">Support</a></nav>
+</header>
+<main>
+
+<section class="hero">
+  <h1>What if your loop could branch, and you set the odds?</h1>
+  <p class="lede">Write a few short phrases and join them with roads. At each fork, Waytune picks the next phrase by the odds you set: 65% of the time this way, 35% that way. It plays the synths you already have.</p>
+  <button class="key" data-plays="hero">Hear it play</button>
+  <a class="store-badge" data-store-live hidden href="#" aria-label="Download Waytune on the App Store"><img src="img/app-store-badge-white.svg" alt="Download on the App Store" width="132" height="44"></a>
+  <p class="small">A MIDI effect plugin (AUv3) and an app, for iPad, iPhone and Mac.<span data-store-soon> Coming soon.</span></p>
+  <div class="tile home"><video id="hero" data-film data-loops src="img/hero.mp4" poster="img/hero.webp" muted playsinline preload="metadata" aria-label="Waytune on an iPad, playing a tune. A white playhead moves from one waypoint to the next."></video></div>
+</section>
+
+<section id="twice">
+  <div class="intro">
+    <h2>The same map, played twice</h2>
+    <p>Each colored box on the map is a waypoint, and it holds one short phrase. When a phrase ends, Waytune picks one of the roads out of it. These are two real takes of one map. Nothing was changed in between.</p>
+  </div>
+  <div class="takes">
+    <div class="take"><div class="tile ca"><video id="one" data-film src="img/take-1.mp4" poster="img/take-1.webp" muted playsinline preload="none" aria-label="The first take. From Home it goes to A, D and F, then to B, D and F."></video></div><ol class="route" data-route="one" aria-label="The way it went"><li class="home">Home</li><li class="ca">A</li><li class="cd">D</li><li class="cf">F</li><li class="home">Home</li><li class="cb">B</li><li class="cd">D</li><li class="cf">F</li></ol><div class="bar"><button class="key" data-plays="one">Play the first take</button></div></div>
+    <div class="take"><div class="tile cb"><video id="two" data-film src="img/take-2.mp4" poster="img/take-2.webp" muted playsinline preload="none" aria-label="The second take. From Home it goes to B, E and F, then to A, D and F."></video></div><ol class="route" data-route="two" aria-label="The way it went"><li class="home">Home</li><li class="cb">B</li><li class="ce">E</li><li class="cf">F</li><li class="home">Home</li><li class="ca">A</li><li class="cd">D</li><li class="cf">F</li></ol><div class="bar"><button class="key" data-plays="two">Play the second take</button></div></div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How you make one</h2>
+  <ol class="steps">
+    <li><button class="tile ca " data-full="img/phone-edit.webp"><img src="img/step-write.webp" alt="A phrase in the note grid, above a piano" width="786" height="516" loading="lazy"></button><h3>1. Write a short phrase</h3><p>Tap it out on the piano, or draw the notes with your finger. Marks on the keys show which notes are in your key.</p></li>
+    <li><button class="tile home " data-full="img/ipad-map.webp"><img src="img/step-road.webp" alt="Two roads leave Home, one to waypoint A and one to waypoint B" width="940" height="616" loading="lazy"></button><h3>2. Give it somewhere to go</h3><p>Add another waypoint and Waytune draws the road to it. Add a second one, and now the tune has a choice.</p></li>
+    <li><button class="tile cb " data-full="img/phone-goes.webp"><img src="img/step-odds.webp" alt="Bars that show how often waypoint B goes to D and to E" width="786" height="516" loading="lazy"></button><h3>3. Set how often it goes there</h3><p>Set a road to 65% and the tune takes it 65% of the time. Drag the bar, or type the number you want.</p></li>
+  </ol>
+</section>
+
+<section>
+  <div class="row">
+    <div>
+      <h2>Turn one good phrase into several</h2>
+      <p>You don't have to write every waypoint from nothing. Copy a phrase to a new waypoint, then open <b>Change it</b>.</p>
+      <p>Each picture shows your own phrase after the change: busier, calmer, upside down, backwards. Tap the one you like. If you miss the old one, Undo brings it back.</p>
+    </div>
+    <button class="tile cd " data-full="img/phone-change.webp"><img src="img/phone-change.webp" alt="Waytune on an iPhone, with a picture of each way to change the phrase" width="786" height="1520" loading="lazy"></button>
+  </div>
+</section>
+
+<section id="playheads" class="stack">
+  <div class="intro">
+    <h2>Play a bass line and a melody from one map</h2>
+    <p>Add a second playhead and it finds its own way around the same map. Here, playhead 2 starts at B, an octave lower and at half the speed.</p>
+    <p>You can have up to four. Each has its own MIDI output, so each can play a different synth.</p>
+  </div>
+  <div class="tile cc wide-pic"><video id="heads" data-film data-loops src="img/heads.mp4" poster="img/heads.webp" muted playsinline preload="none" aria-label="Two numbered playheads moving around the same map at different speeds"></video></div>
+  <div class="bar"><button class="key" data-plays="heads">Hear both playheads</button></div>
+</section>
+
+<section id="aum" class="stack">
+  <div class="intro">
+    <h2>Use it in AUM with your own synths</h2>
+    <p>Load Waytune as a MIDI effect, connect it to an instrument, and press Play in AUM. Waytune follows AUM's tempo, and your map is saved with your session.</p>
+    <p>The walkthrough shows you how to connect an instrument the first time. If you'd rather start without a host, the Waytune app has a simple sound of its own.</p>
+  </div>
+  <button class="tile ce wide-pic" data-full="img/aum-map.webp"><img src="img/aum-map.webp" alt="Waytune at the size AUM opens it on a 13-inch iPad" width="2048" height="668" loading="lazy"></button>
+</section>
+
+<section>
+  <h2>What else you can do</h2>
+  <div class="more">
+    <div class="home"><h3>Change how adventurous it is</h3><p>Slide Adventure one way for the likeliest roads, or the other way for the surprising ones. The middle is the map as you drew it.</p></div>
+    <div class="ca"><h3>Move the tune with a chord</h3><p>Hold a chord on your keyboard and every phrase shifts to fit it.</p></div>
+    <div class="cb"><h3>Give a road a rule</h3><p>Open a road every 4th time, only after a certain waypoint, or only while you hold a note.</p></div>
+    <div class="cc"><h3>Start from a map that's ready</h3><p>Pick Melody, Bass line, Arpeggio or Ambient, then change whatever you like.</p></div>
+    <div class="cd"><h3>Keep a take you love</h3><p>Save what it just played, and play that exact way through again later.</p></div>
+    <div class="cf"><h3>Make it play the same way</h3><p>When a song needs it, one setting makes Waytune take the same roads every time you press Play.</p></div>
+  </div>
+</section>
+
+<section class="close">
+  <img src="img/icon.svg" alt="" width="120" height="120">
+  <h2 data-store-soon>Waytune is coming soon</h2>
+  <h2 data-store-live hidden>Get Waytune</h2>
+  <p>For iPad, iPhone and Mac.</p>
+  <a class="store-badge" data-store-live hidden href="#" aria-label="Download Waytune on the App Store"><img src="img/app-store-badge-white.svg" alt="Download on the App Store" width="132" height="44"></a>
+</section>
+
+</main>
+<div class="viewer" role="dialog" aria-modal="true" aria-label="Picture, full size" hidden><img alt=""><button class="close-v">Close</button></div>
+<footer>
+  <span>© 2026 Chai Wellness</span><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a data-discord hidden href="#"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2.1 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.5-13.7ZM8.3 15.3c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg> Discord</a>
+</footer>
+<script src="store.js"></script>
+<script src="site.js?v=2"></script>
+</body>
+</html>
